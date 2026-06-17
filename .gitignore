@@ -1,0 +1,15 @@
+# Secret Files
+.env
+google-credentials.json
+
+# Dependencies
+node_modules/
+.expo/
+
+# Build Files
+dist/
+build/
+uploads/
+
+# System Files
+.DS_Store
